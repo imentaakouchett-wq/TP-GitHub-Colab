@@ -1,0 +1,7 @@
+Git et GitHub
+
+L'objectif de ce TP est de se familiariser
+avec Git et GitHub, d'apprendre à gérer les
+projets, suivre les modifications des fichiers,
+enregistrer les versions et partager le travail
+en ligne à l'aide des commandes Git.
